@@ -275,15 +275,15 @@ Add your screenshots to `docs/screenshots/` and link them here.
 
 | Landing page | Donor portal |
 |---|---|
-| ![Landing](docs/screenshots/landing.png) | ![Donor](docs/screenshots/donor.png) |
+| ![Landing](landing.png) | ![Donor](donor.png) |
 
 | NGO portal | Volunteer page |
 |---|---|
-| ![NGO](docs/screenshots/ngo.png) | ![Volunteer](docs/screenshots/volunteer.png) |
+| ![NGO](ngo.png) | ![Volunteer](volunteer.png) |
 
 | Admin dashboard |
 |---|
-| ![Admin](docs/screenshots/admin.png) |
+| ![Admin](admin.png) |
 
 ## SDG Alignment
 - **SDG 2, Zero Hunger:** redirects surplus food to people in need.

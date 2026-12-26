@@ -1,0 +1,26 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: food-redistribution-backend
+
+app:
+  jwt:
+    secret: "9f8e7d6c5b4a3928170f1e2d3c4b5a69788796a5b4c3d2e1f001122334455667"
+    expiration-ms: 86400000 # 24 hours
+  matching:
+    max-radius-km: 25.0
+    weight-distance: 0.35
+    weight-urgency: 0.30
+    weight-capacity: 0.20
+    weight-history: 0.15
+
+server:
+  port: 8080
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method

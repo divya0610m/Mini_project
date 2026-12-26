@@ -1,0 +1,34 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+dist/
+build/
+.vscode/
+
+# Java JDK
+tools/jdk-17.0.12+7/
+
+# Maven generated files
+backend/target/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# General generated files
+**/node_modules/
+**/target/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Maven installation
+tools/apache-maven-3.9.6/
