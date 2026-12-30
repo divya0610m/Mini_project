@@ -319,4 +319,9 @@ Add your screenshots to `docs/screenshots/` and link them here.
 See the project report in `docs/` for the full reference list.
 
 ## License
-Add a license of your choice (for example MIT) or state that this is an academic project.
+Copyright (C) 2026 Divya Lakshmi M, Rushmitha R, Shreyeshkar Sekar.
+
+This project is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License as published by the Free Software Foundation, either version 3 of
+the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY.
+See the [LICENSE](LICENSE) file for details.
